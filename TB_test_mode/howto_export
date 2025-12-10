@@ -1,2 +1,4 @@
 The module FileExport.vhd is used to export data from tb_pwm_gen.v
-To get the 
+The output file name can be changed but it's set to "data_out.txt" by default.
+The Matlab code in this folder can be used to then plot the data in both time and frequency domains.
+Note that the name of the files need to be changed.
