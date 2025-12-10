@@ -1,1 +1,2 @@
-To export the data from the TB the 
+The module FileExport.vhd is used to export data from tb_pwm_gen.v
+To get the 
